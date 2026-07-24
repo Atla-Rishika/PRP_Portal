@@ -1,0 +1,524 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', Arial, sans-serif;
+}
+.recruiter-page {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #F3F4F6;
+    padding: 32px 20px;
+}
+.recruiter-container {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    height: 85vh;
+    min-height: 620px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.12);
+    overflow: hidden;
+}
+.recruiter-left-panel {
+    width: 40%;
+    height: 100%;
+    padding: 40px 45px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-right: 1px solid #f3f4f6;
+    background: linear-gradient(160deg, #c8bff2 0%, #c4bbf0 45%, #FFFFFF 100%);
+}
+.recruiter-right-panel {
+    width: 60%;
+    height: 100%;
+    padding: 40px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+}
+.recruiter-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.recruiter-brand img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+.recruiter-brand h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111827;
+    letter-spacing: 0.5px;
+    line-height: 1.2;
+}
+.recruiter-brand span {
+    font-size: 9px;
+    color: #9ca3af;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+.recruiter-left-content {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.recruiter-left-content h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 12px;
+}
+.recruiter-left-content > p {
+    color: #6b7280;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+.recruiter-left-content h5 {
+    text-align: center;
+    color: #9ca3af;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-bottom: 16px;
+}
+.recruiter-role-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px; 
+}
+.role-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #f3f4f6;
+    border-radius: 12px;
+    padding: 14px 16px;  
+    cursor: pointer;
+    transition: all 0.2s ease;
+    background: #ffffff;
+}
+.role-card:hover {
+    border-color: #e5e7eb;
+}
+.role-card.active {
+    border: 1.5px solid #8b5cf6;
+    background: linear-gradient(135deg, #F3E8FF 0%, #C4B5FD 100%);
+}
+.recruiter-role-left {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+.recruiter-role-left img {
+    width: 32px;
+    height: 32px;
+}
+.recruiter-role-left h4 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 2px;
+    color: #111827;
+}
+.recruiter-role-left p {
+    font-size: 12px;
+    color: #6b7280;
+    line-height: 1.3;
+}
+.radio {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1.5px solid #d1d5db;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.active-radio {
+    border-color: #8b5cf6;
+    background: #8b5cf6;
+}
+.dot {
+    width: 6px;
+    height: 6px;
+    background: #ffffff;
+    border-radius: 50%;
+}
+.recruiter-support {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.recruiter-support-icon {
+    width: 16px;
+    height: 16px;
+}
+.recruiter-form-header{
+    display:flex;
+    align-items:center;
+    gap:22px;
+    margin-bottom:35px;
+}
+.recruiter-header-logo-box{
+    width:72px;
+    height:72px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+}
+.recruiter-header-logo-box img{
+    width:34px;
+    height:34px;
+    object-fit:contain;
+    border-radius: 50%;
+}
+.header-text{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+.header-text h2{
+    margin:0;
+    font-size:32px;
+    font-weight:700;
+    color:#111827;
+    line-height:1.2;
+}
+.header-text p{
+    margin-top:6px; 
+    font-size:15px;
+    color:#6B7280;
+    line-height:1.5;
+}
+.recruiter-register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px; 
+    max-width: 640px;
+    width: 100%;
+}
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.input-group label {
+    font-family: Geist, sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    color: #494453;
+}
+.dropdown-icon {
+    width: 14px;
+    height: 14px;
+    object-fit: contain;
+}
+.search-icon {
+    position: absolute;
+    right: 240px;
+    width: 16px;
+    height: 16px;
+    pointer-events: none;
+}
+.input-group input,
+.input-icon,
+.password-box,
+.select-box {
+    width: 100%;
+    height: 42px; 
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #111827;
+    background: #ffffff;
+    transition: all 0.2s;
+}
+.input-group input {
+    padding: 0 12px;
+    outline: none;
+}
+.input-icon, .password-box {
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+}
+.input-icon input, .password-box input {
+    border: none;
+    outline: none;
+    flex: 1;
+    height: 100%;
+    padding: 0;
+}
+.input-icon svg, .password-box svg, .select-box svg {
+    color: #6b7280;
+    flex-shrink: 0;
+}
+.input-group input:focus,
+.input-icon:focus-within,
+.password-box:focus-within,
+.select-box:focus-within {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.08);
+}
+.phone-layout {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+.country-dropdown {
+    width: 65px;
+    height: 42px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 500;
+    color: #111827;
+    background: #ffffff;
+    gap: 4px;
+}
+.phone-layout input {
+    flex: 1;
+}
+.select-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+}
+.select-box select {
+    appearance: none;
+    border: none;
+    outline: none;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    font-size: 13px;
+    color: #111827;
+    cursor: pointer;
+}
+.select-box svg {
+    position: absolute;
+    right: 12px;
+    pointer-events: none;
+}
+.password-box button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.recruiter-terms {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #4b5563;
+    margin-top: 2px;
+}
+.recruiter-terms input[type="checkbox"] {
+    width: 15px;
+    height: 15px;
+    border-radius: 4px;
+    border: 1px solid #d1d5db;
+    accent-color: #8b5cf6;
+    cursor: pointer;
+}
+.recruiter-terms span {
+    color: #7c3aed;
+    font-weight: 500;
+}
+.recruiter-register-btn {
+    height: 44px;
+    border: none;
+    border-radius: 8px;
+    background: #7c3aed;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    margin-top: 4px;
+}
+.recruiter-register-btn:hover {
+    background: #6d28d9;
+}
+.recruiter-login-link {
+    text-align: center;
+    color: #4b5563;
+    font-size: 13px;
+    margin-top: 2px;
+}
+.recruiter-login-link a {
+    color: #7c3aed;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 4px;
+}
+
+/* Tablets */
+@media (max-width: 1024px) {
+    .recruiter-register-container {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 100vh;
+}
+.recruiter-left-panel,
+.recruiter-right-panel {
+    width: 100%;
+    height: auto;
+    padding: 32px 24px;
+    overflow: visible;
+}
+.recruiter-left-panel {
+    border-right: none;
+    border-bottom: 1px solid #f3f4f6;
+}
+.recruiter-right-panel {
+    display: flex;
+    justify-content: center;
+}
+.register-form {
+    width: 100%;
+    max-width: 600px;
+}
+}
+
+@media (max-width: 768px) {
+.recruiter-left-panel,
+.recruiter-right-panel {
+    padding: 24px 20px;
+}
+.register-form {
+    max-width: 100%;
+}
+.input-group input,
+.input-group select,
+.input-group textarea,
+.btn,
+button {
+    width: 100%;
+}
+h1,
+h2 {
+    font-size: 1.6rem;
+}
+p{
+    font-size: 0.95rem;
+}
+} 
+@media (max-width: 480px) {
+.recruiter-left-panel,
+.recruiter-right-panel {
+    padding: 20px 16px;
+}
+h1,
+h2 {
+    font-size: 1.4rem;
+}
+.input-group {
+    margin-bottom: 16px;
+}
+.support {
+    font-size: 13px;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.btn,
+button {
+    padding: 12px;
+    font-size: 15px;
+}
+}  
+
+/* Popup Overlay */
+.recruiter-popup-overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+    background:rgba(0,0,0,0.45);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+.recruiter-popup-box{
+    width:400px;
+    background:#fff;
+    border-radius:16px;
+    padding:35px 30px;
+    text-align:center;
+    box-shadow:0 20px 50px rgba(0,0,0,.15);
+    animation:popup .25s ease;
+}
+@keyframes popup{
+    from{
+        transform:scale(.8);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+.recruiter-success-icon{
+    width:70px;
+    height:70px;
+    margin:auto;
+    margin-bottom:20px;
+    background:#5B21B6;
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:34px;
+    font-weight:bold;
+}
+.recruiter-popup-box h2{
+    font-size:24px;
+    margin-bottom:10px;
+    color:#111827;
+}
+.recruiter-popup-box p{
+    color:#374151;
+    font-size:15px;
+    margin-bottom:25px;
+}
+.recruiter-popup-btn{
+    width:100%;
+    height:45px;
+    border:none;
+    border-radius:8px;
+    background:#5B21B6;
+    color:white;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+}
+.recruiter-popup-btn:hover{
+    background:#4C1D95;
+}
