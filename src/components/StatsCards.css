@@ -1,0 +1,89 @@
+.admindash-statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .admindash-statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.admindash-statCard {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 20px 22px;
+  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.05);
+  border: 1px solid #eef0f5;
+}
+
+.admindash-statCardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.admindash-statLabel {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #282829;
+}
+
+.admindash-statIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admindash-statIcon img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.admindash-statValue {
+  font-size: 30px;
+  font-weight: 800;
+  color: #14142b;
+  margin-bottom: 10px;
+}
+
+.admindash-statNote {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.admindash-statNoteIcon {
+  width: 14px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.admindash-statNote--up {
+  color: #22a35a;
+}
+
+.admindash-statNote--neutral {
+  color: #8a5cf6;
+}
+
+.admindash-statNote--warn {
+  color: #e08b1d;
+}
+
+.admindash-statNote--muted {
+  color: #8a94a6;
+}

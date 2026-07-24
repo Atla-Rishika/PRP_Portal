@@ -1,0 +1,52 @@
+.admindash-app {
+  display: flex;
+  width: 1440px;
+  min-height: 960px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.admindash-mainWrapper {
+  width: 1072px;
+  min-width: 1072px;
+  display: flex;
+  flex-direction: column;
+  background-color: #f4f5fa;
+}
+
+.admindash-content {
+  padding: 32px 55px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 962px;
+}
+
+.admindash-middleRow {
+  display: grid;
+  grid-template-columns: repeat(3, 304px);
+  gap: 24px;
+  align-items: stretch;
+}
+
+@media (max-width: 1500px) {
+  .admindash-app {
+    width: 100%;
+  }
+
+  .admindash-mainWrapper {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 1100px) {
+  .admindash-middleRow {
+    grid-template-columns: 1fr;
+  }
+
+  .admindash-content {
+    width: 100%;
+  }
+}
